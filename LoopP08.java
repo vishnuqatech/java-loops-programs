@@ -1,0 +1,18 @@
+import java.util.*;
+public class LoopP08{
+public static void main(String args[] ){
+Scanner s=new Scanner(System.in);
+System.out.println("Enter the number");
+int num=s.nextInt();
+int i=1;
+int sum=0;
+while(i<=num){
+	if(i%2==0){
+	sum=sum+i;
+System.out.println("even number : " + i + "  sum "+ sum);
+}
+i++;
+}
+System.out.println("sum"+sum);
+}
+}
