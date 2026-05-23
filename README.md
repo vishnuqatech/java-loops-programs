@@ -1,1 +1,1 @@
-# java-loops-programs
+# java-loops-practice-programs
